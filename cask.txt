@@ -2,7 +2,6 @@ amazon-chime
 anaconda
 calibre                 # ebook manager
 cleanmymac
-dash
 discord
 docker
 dropbox
