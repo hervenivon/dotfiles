@@ -81,7 +81,6 @@ plugins=(
   common-aliases
   copyfile
   copypath
-  dash
   docker
   emoji
   encode64
